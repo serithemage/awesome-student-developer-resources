@@ -6,7 +6,7 @@ A curated list of discounts and free programs for student developers — focused
 
 **English** | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-_Last updated: 2026-10-26_
+_Last updated: 2026-11-30_
 
 <!-- AUTO-UPDATE-NOTICE:START -->
 > This repository is updated through weekly automated agent research (Mondays, 00:00 UTC). [How updates work](docs/UPDATING.md#english). Changes appear after the update pull request is merged.
@@ -32,32 +32,34 @@ _Last updated: 2026-10-26_
 
 - 🎓 [Replit Student Discount](https://replit.com/edu/students) - 50% off the Replit Core plan ($10/month) for students, including full AI credits for Replit Agent to build and deploy apps from natural language. Verify with a .edu email.
 - 🎓 [Lovable for Students](https://lovable.dev/students) - 50% off the Lovable Pro plan ($12.50/month) for up to 12 months. Available to students at accredited universities worldwide; verify with a university email or student ID. Must be activated from the Free plan and cannot be reactivated once cancelled.
-- 🎓 [Bolt.new Education Discount](https://bolt.new/education-discount) - 50% off Bolt Pro for university and higher-education students (teachers get Pro for free). Verify via SheerID to receive a coupon code; K-12 is not eligible.
-- 🎓 [v0 for Students (Vercel)](https://v0.app/students) - 1 year of v0 Premium for free — Vercel's AI app builder that generates full-stack apps from prompts. Limited to partner schools (Stanford, MIT, Berkeley, Georgia Tech, Waterloo, and more); sign up with a school email.
+- 🎓 [Bolt.new Education Discount](https://bolt.new/education-discount) - The official education-discount page is no longer available. Bolt's current pricing lists Free ($0), Pro ($25/month), Teams ($30 per member/month), and Enterprise plans, with no student or educator discount. The former 50% student discount and free Pro offer for teachers can no longer be verified. Current pricing: https://bolt.new/pricing.
+- 🎓 [v0 for Students (Vercel)](https://v0.app/students) - 1 year of complimentary v0 access for students who verify enrollment at an active school. Vercel's AI app builder generates full-stack apps from prompts, and the offer is limited to 15 partner schools: Stanford, Harvard, MIT, Princeton, UC Berkeley, San Francisco State, Arizona State, Georgia Tech, University of Waterloo, New York University, Grand Canyon University, Northwestern, University of Washington, Cornell, and USC.
+- 🎓 [Cocodly for Students](https://www.cocodly.com/programs/students) - Up to 30% off yearly Cocodly Core for verified students building coursework portfolios, club sites, and side projects with AI. Apply from a school-issued .edu or equivalent email to support with the subject "Student discount verification"; Cocodly replies with a one-time discount code or a checkout link for the yearly plan in the student's region. Discounts apply to personal educational use.
 
 ## AI Coding Tools
 
 - 🆓 [GitHub Copilot Free](https://github.com/features/copilot) - AI coding assistant from GitHub. The free plan includes 2,000 code completions per month plus a limited chat allowance; students verified through the GitHub Student Developer Pack get the GitHub Copilot Student plan for free.
-- 🆓 [Cursor Free Plan](https://www.cursor.com/) - AI-powered code editor based on VS Code. The free Hobby plan includes limited Agent, Chat, and Tab completion usage with the Auto model — no credit card required; paid plans start at $20/month.
-- 🎓 [Zed Education](https://zed.dev/education) - 1 year of Zed Pro for free for university students aged 18+, including $10/month in AI token credits and unlimited edit predictions. Requires a GitHub account at least 30 days old and a university email; converts to the Free plan after 1 year.
+- 🆓 [Cursor Free Plan](https://www.cursor.com/) - AI-powered code editor based on VS Code. The $0/month Free plan includes limited Agent and Chat requests plus limited Tab completions with Cursor models (Grok and Composer), and requires no credit card; paid plans start at $8/month for Plus. The legacy free Hobby plan remains available to existing users but is not offered to new customers.
+- 🎓 [Zed Education](https://zed.dev/education) - 1 year of the Zed Student plan for free for university students aged 18+, including hosted AI access (GPT Luna) with $10/month in credits, unlimited edit predictions, and real-time multiplayer collaboration. Requires a GitHub account at least 30 days old and a current university email; converts to the Free plan after 12 months.
 - 🎓 [OpenAI Codex Student Credits](https://developers.openai.com/community/students) - $100 worth (2,500 credits) of ChatGPT credits usable with Codex, OpenAI's coding agent. Valid for 12 months after issue, one per person. Available to degree-seeking university students in the US and Canada; verify via SheerID.
 - 🎓 [Kiro for Students](https://kiro.dev/students/) - AI coding agent from AWS supporting code generation, debugging, and optimization, with strong AWS service integration. Students aged 18+ at 132 universities across 16 countries receive 1,000 credits per month free for one year, including premium models and Kiro Web. Verify via SheerID with a university email.
 - 🆓 [Continue.dev](https://www.continue.dev/) - Open-source AI coding agent for VS Code, JetBrains IDEs, and the CLI. Continue has been acquired by Cursor; the open-source codebase remains freely available.
-- 🆓 [Google Antigravity](https://antigravity.google/) - Google's agent-first IDE for building software with autonomous agents. The free individual plan includes Gemini 3 models, Claude, and GPT-OSS, with unlimited Tab completions and unlimited command requests under weekly rate limits.
+- 🆓 [Google Antigravity](https://antigravity.google/) - Google's agentic development platform spanning an app, CLI, IDE extensions, and a Python SDK. The $0/month individual plan includes parallel background agents, subagents, browser use, scheduled tasks, and a baseline agent quota refreshed weekly, with Gemini 4 Hydrogen, Gemini 3.8 Flash, Claude Sonnet 4.6 (thinking), Claude Opus 4.6 (thinking), and GPT-OSS-120b; several models are marked for removal on November 30, 2026. Requires a personal Google account, age 18+, and a supported country or territory; work or school Google Workspace accounts do not receive personal plans.
+- 🎓 [Mistral Vibe Education Plan](https://mistral.ai/pricing/) - Verified students and teachers can get Mistral Pro, including full access to Vibe for all-day coding and long-running tasks, for $5.99/month instead of $14.99/month. Verification requires an institutional email address issued by the educational institution; personal addresses such as Gmail, iCloud, or Outlook are not accepted, and student IDs or enrollment certificates are not a substitute.
 
 ## AI Assistants & Education Plans
 
 - 🎓 [ChatGPT Edu](https://openai.com/chatgpt/education/) - OpenAI's ChatGPT Edu is designed for universities and higher education institutions, offering students and faculty access to OpenAI's latest flagship models, enterprise-grade security, higher message limits, and tools for data analysis, tutoring, and research. Institutions can deploy it campus-wide at an affordable price.
-- 🎓 [Claude for Education](https://www.anthropic.com/education) - Anthropic's Claude for Education provides a version of Claude specialized for higher education, including Learning mode for guided study, API credits for student projects, and partnerships with numerous universities. Institutions can contact Anthropic for campus-wide access.
+- 🎓 [Claude for Education](https://www.anthropic.com/education) - Anthropic's Claude for Education provides a version of Claude specialized for higher education, including Learning mode for guided study, institutional data protections, and department-wide deployment. Institutions can contact Anthropic for campus-wide access; individual students cannot sign up directly.
 - 🎓 [Gemini for Students](https://gemini.google/students/) - Google offers eligible students outside the US a free 12-month Google AI Plus plan, and Google AI Pro at a student discount. Google AI Pro can also be bundled with a YouTube Premium student plan for up to 4 years. Verified via SheerID with a school email; redeem by December 31, 2026.
-- 🎓 [Perplexity Education Pro](https://www.perplexity.ai/students) - 50% off Perplexity Pro ($10/month) for university students, faculty, and staff, including education features such as Learn Mode. Verify via SheerID.
+- 🎓 [Perplexity Education Pro](https://www.perplexity.ai/students) - Perplexity Pro for verified students and educators at $10/month, a discount from standard Pro, including education features such as Learn Mode. Verify via SheerID; the discount is available only through checkout on perplexity.ai and must be re-verified annually.
 - 🆓 [StudyArena](https://studyarena.com) - Free three-model comparisons for study questions: read anonymous answers, vote, then reveal the models. Requires only a free account (Google, Apple, Discord or email) — no student verification. Choosing models and six-answer comparisons require the Supporter plan ($20/month).
 
 ## Developer Tools
 
 - 🆓 [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) - Free integrated development environment (IDE) from Microsoft, available to students, open-source contributors, and individual developers. The GitHub Student Developer Pack also includes 1 year of Visual Studio Enterprise for free.
 - 🎓 [JetBrains Free Educational Licenses](https://www.jetbrains.com/community/education/#students) - Free access to professional development tools such as IntelliJ IDEA, PyCharm, and PhpStorm. Verify with a school email to receive a 1-year license, renewable for free while enrolled.
-- 🎓 [GitHub Student Developer Pack](https://education.github.com/pack) - Over $100,000 worth of developer tools and services for students, including GitHub Pro, GitHub Copilot, JetBrains IDEs, and Canva. Open to students aged 13 and up.
+- 🎓 [GitHub Student Developer Pack](https://education.github.com/pack) - Over $100,000 worth of developer tools and services for students, including GitHub Pro, GitHub Copilot Student, JetBrains IDEs, and Canva. Open to students aged 13 and up.
 - 🎓 [Unity Student Plan](https://unity.com/products/unity-student) - Free access to the Unity Pro game development platform for students, including real-time rendering and multiplayer features.
 - 🆓 [Unreal Engine for Students](https://www.unrealengine.com/en-US/students-and-schools) - Epic Games' program allowing students to use Unreal Engine free of charge for educational purposes — learning game development, building projects, and creating interactive experiences.
 - 🆓 [Docker Desktop](https://www.docker.com/products/docker-desktop/) - Free for personal use, students and educators, and small businesses (fewer than 250 employees and under $10 million in annual revenue). Supports container-based development environments and Docker Hub access.
@@ -80,7 +82,7 @@ _Last updated: 2026-10-26_
 
 ## Productivity
 
-- 🎓 [Notion for Students and Educators](https://www.notion.so/students) - Free Plus plan for students and educators. Notion is an all-in-one productivity tool for note-taking, task management, and wikis. Sign up with a school email.
+- 🎓 [Notion for Students and Educators](https://www.notion.so/students) - Free Education Plan for individual students: a one-member workspace with unlimited pages and blocks, file uploads, more customization and publishing features, and 30-day version history. Student-led organizations at select verified higher-education institutions can also use the plan and add members for free. Sign in with an education institution email recognized by the WHED.
 
 ## Contributing
 
