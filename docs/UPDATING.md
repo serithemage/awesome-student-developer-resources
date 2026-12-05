@@ -24,7 +24,10 @@ update pull request is reviewed and merged; the workflow does not merge it autom
    One editor then updates all three READMEs from these reports, without further web
    research. These checks do not independently prove that an agent interpreted a
    source correctly. Unverified benefit descriptions are preserved. Ended programs
-   are reported for human review and are not automatically deleted.
+   are reported for human review and are not automatically deleted. Student/school
+   promotions with an officially confirmed deadline within two months are highlighted
+   in a top warning banner (`> [!WARNING]`) below the update notice for each applicable
+   language, and removed from the banner once expired or extended beyond two months.
 5. Automation restores the permanent README notices, stamps the update dates in UTC,
    and creates or updates the `bot/weekly-update` pull request with a Korean report.
 
@@ -73,7 +76,10 @@ script when intentionally changing the notices; do not remove their markers.
    추가 웹 조사 없이 보고서를 바탕으로 세 언어 README를 함께 갱신합니다. 이 검사는
    에이전트가 공식 내용을 정확히 해석했는지까지 독립적으로 보증하지 않습니다.
    확인하지 못한 기존 혜택 설명은 유지하고, 종료된 프로그램은 자동 삭제하지 않고
-   사람이 검토할 제거 후보로 보고합니다.
+   사람이 검토할 제거 후보로 보고합니다. 공식 페이지에서 확인된 마감일이 2개월 이하로
+   남은 학생·학교 대상 프로모션은 해당하는 언어판의 자동 갱신 안내문 아래에 상단 경고
+   배너(`> [!WARNING]`)로 강조하며, 마감이 지났거나 2개월 초과로 연장되면 배너에서
+   제거합니다.
 5. 자동화가 README의 고정 안내문을 복원하고 갱신일을 UTC 날짜로 기록한 뒤,
    한국어 조사 보고서와 함께 `bot/weekly-update` PR을 생성하거나 갱신합니다.
 
@@ -118,7 +124,10 @@ Exa 비용이 포함되지 않습니다. 전체 자료는 `gh run download RUN_I
    追加のウェブ調査をせず、報告に基づいて3言語のREADMEを更新します。この検査は、
    エージェントが公式情報を正しく解釈したことまで独立に保証するものではありません。
    確認できない既存の特典説明は維持し、終了したプログラムは自動削除せず、
-   人による確認が必要な削除候補として報告します。
+   人による確認が必要な削除候補として報告します。公式ページで締切が2か月以内と
+   確認された学生・学校向けプロモーションは、該当する言語版の自動更新案内ブロックの
+   直下に警告バナー（`> [!WARNING]`）を表示し、期限切れまたは2か月超の延長が確認された
+   場合はバナーから削除します。
 5. 自動処理でREADMEの固定案内文を復元し、UTCの更新日を記録したうえで、
    韓国語の調査報告を添えて`bot/weekly-update`のPRを作成または更新します。
 

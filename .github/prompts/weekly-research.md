@@ -24,6 +24,11 @@ assigned name and URL. Other groups cover the remaining entries concurrently.
   for `unchanged` and `unverifiable` entries. Regional findings can still be recorded.
 - Check exact plan names, credits, discounts, duration, age restrictions and deadlines.
   Do not apply a US-only price or benefit globally or to Korea/Japan.
+- Whenever an official page states an explicit application or promotion deadline for a
+  student/school program, record the exact date (`YYYY-MM-DD`), regional scope and direct
+  official application URL in `eligibility`, `korea.conditions` / `japan.conditions` and
+  `evidence.facts` so the editor can maintain top warning banners for deadlines within
+  two months.
 
 ## Country eligibility
 
