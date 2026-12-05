@@ -68,6 +68,7 @@ _최종 갱신: 2026-12-05_
 - 🎓 [Unity Student Plan](https://unity.com/products/unity-student) - Unity는 학생들에게 Unity Pro 게임 개발 플랫폼에 대한 무료 접근권을 제공합니다. 실시간 렌더링, 멀티플레이어 등의 기능이 포함됩니다.
 - 🆓 [Unreal Engine for Students](https://www.unrealengine.com/en-US/students-and-schools) - Epic Games에서 제공하는 프로그램으로, 학생들이 Unreal Engine을 교육 목적으로 무료 사용할 수 있습니다. 게임 개발 학습, 프로젝트 제작, 인터랙티브 경험 구축 등에 활용할 수 있습니다.
 - 🆓 [Docker Desktop](https://www.docker.com/products/docker-desktop/) - Docker Desktop은 개인 사용자, 학생·교육자, 소규모 기업(직원 250명 미만이면서 연 매출 $1,000만 미만)에게 무료로 제공됩니다. 컨테이너 기반 개발 환경 구축, Docker Hub 접근 등을 지원합니다.
+- 🆓 [Emuly](https://emuly.xyz/) - 본인의 GitHub Codespace에서 실행되고 브라우저로 스트리밍되는 오픈소스 Android 에뮬레이터(Android 16)로, 사양이 낮은 노트북에서도 사용할 수 있습니다. 누구나 무료입니다. GitHub Student Developer Pack으로 받는 GitHub Pro에는 매월 180 Codespaces 코어 시간(에뮬레이터 약 45시간)이 포함됩니다.
 
 ## 클라우드
 
