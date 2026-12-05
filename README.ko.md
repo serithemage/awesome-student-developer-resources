@@ -6,13 +6,20 @@
 
 [English](README.md) | **한국어** | [日本語](README.ja.md)
 
-_최종 갱신: 2026-10-26_
+_최종 갱신: 2026-12-05_
 
 <!-- AUTO-UPDATE-NOTICE:START -->
 > 이 저장소는 매주 월요일 오전 9시(한국 시간)에 에이전트가 자동으로 조사하여 업데이트 PR을 만듭니다. [업데이트 과정](docs/UPDATING.md#한국어)을 참고하세요. 변경 내용은 PR 병합 후 반영됩니다.
 >
 > 에이전트 조사에 기반하므로 오류나 오래된 정보가 포함될 수 있습니다. 신청 전 공식 프로그램 페이지에서 현재 혜택, 신청 자격과 기한을 확인하세요.
 <!-- AUTO-UPDATE-NOTICE:END -->
+
+> [!WARNING]
+> **⏰ 마감 임박: Google 한국 대학생 AI 프로모션 (2026년 12월 31일 마감)**
+>
+> 만 18세 이상 자격을 갖춘 한국 대학생은 **Google AI Plus 12개월 무료**(400GB 스토리지, 2배 사용량 한도, Gemini Omni·학습 도구 포함) 혜택을 **2026년 12월 31일까지** 신청할 수 있습니다. 학교 이메일로 SheerID 학생 인증과 유효한 결제 수단 등록이 필요하며, 무료 체험 종료 전 해지하지 않으면 월 ₩7,500이 자동 청구됩니다.
+>
+> 👉 **[Google One 학생 혜택 신청하기 (one.google.com/ai-student)](https://one.google.com/ai-student)** · [공식 안내 페이지](https://gemini.google/students/)
 
 ## 목차
 
@@ -49,7 +56,7 @@ _최종 갱신: 2026-10-26_
 
 - 🎓 [ChatGPT Edu](https://openai.com/chatgpt/education/) - OpenAI의 ChatGPT Edu는 대학 및 고등 교육 기관을 위해 설계되었습니다. 학생, 교직원에게 OpenAI의 최신 플래그십 모델 접근, 기업 수준의 보안, 높은 메시지 한도, 데이터 분석, 튜터링, 연구 지원 도구를 제공합니다. 기관에서 합리적인 가격으로 캠퍼스 전체에 배포할 수 있습니다.
 - 🎓 [Claude for Education](https://www.anthropic.com/education) - Anthropic의 Claude for Education은 고등 교육을 위한 특화된 Claude 버전을 제공합니다. 가이드 학습을 위한 Learning mode, 학생 프로젝트를 위한 API 크레딧, 다수 대학과의 파트너십이 포함됩니다. 기관에서 Anthropic에 연락하여 캠퍼스 전체 접근권을 요청할 수 있습니다.
-- 🎓 [Gemini for Students](https://gemini.google/students/) - Google은 미국 외 지역의 자격을 갖춘 학생에게 Google AI Plus를 12개월간 무료로 제공하고, Google AI Pro는 학생 할인가로 제공합니다. Google AI Pro를 YouTube Premium 학생 플랜과 묶어 최대 4년간 이용할 수도 있습니다. 학교 이메일로 SheerID 인증을 거치며, 2026년 12월 31일까지 신청해야 합니다.
+- 🎓 [Gemini for Students](https://gemini.google/students/) - **⏰ 마감 임박: 한국 대학생 프로모션 2026년 12월 31일 마감** ([신청하기](https://one.google.com/ai-student)). Google은 한국을 포함한 미국 외 지역의 만 18세 이상 자격을 갖춘 대학생에게 Google AI Plus(400GB 스토리지, 2배 사용량 한도, Gemini Omni·학습 도구)를 12개월간 무료로 제공하고, Google AI Pro는 학생 할인가로 제공합니다. Google AI Pro를 YouTube Premium 학생 플랜과 묶어 최대 4년간 이용할 수도 있습니다. 학교 이메일로 SheerID 인증과 결제 수단 등록이 필요하며(무료 기간 종료 전 미해지 시 월 ₩7,500 자동 청구), **2026년 12월 31일까지 [one.google.com/ai-student](https://one.google.com/ai-student)에서 신청**해야 합니다.
 - 🎓 [Perplexity Education Pro](https://www.perplexity.ai/students) - 대학 이상 재학생·교직원에게 Perplexity Pro를 50% 할인($10/월)으로 제공합니다. Learn Mode 등 교육 기능이 포함되며, SheerID로 인증합니다.
 - 🆓 [StudyArena](https://studyarena.com) - 학습 질문에 대한 세 모델의 답변을 익명으로 비교하고, 투표한 뒤 어떤 모델이었는지 확인할 수 있는 무료 도구입니다. 무료 계정(Google·Apple·Discord·이메일)만 있으면 되고 학생 인증은 필요 없습니다. 모델 직접 선택과 여섯 모델 비교는 유료 Supporter 플랜(월 $20) 기능입니다.
 
