@@ -6,7 +6,7 @@ A curated list of discounts and free programs for student developers — focused
 
 **English** | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-_Last updated: 2026-10-26_
+_Last updated: 2026-12-05_
 
 <!-- AUTO-UPDATE-NOTICE:START -->
 > This repository is updated through weekly automated agent research (Mondays, 00:00 UTC). [How updates work](docs/UPDATING.md#english). Changes appear after the update pull request is merged.
