@@ -6,13 +6,20 @@ A curated list of discounts and free programs for student developers — focused
 
 **English** | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-_Last updated: 2026-12-05_
+_Last updated: 2026-12-07_
 
 <!-- AUTO-UPDATE-NOTICE:START -->
 > This repository is updated through weekly automated agent research (Mondays, 00:00 UTC). [How updates work](docs/UPDATING.md#english). Changes appear after the update pull request is merged.
 >
 > Agent research may contain errors or outdated information. Check the official program website for current benefits, eligibility, and deadlines before applying.
 <!-- AUTO-UPDATE-NOTICE:END -->
+
+> [!WARNING]
+> **⏰ Ending soon: Google Gemini student offer (deadline December 31, 2026)**
+>
+> Eligible university students aged 18+ can claim a **free 12-month Google AI Plus plan** (400 GB storage, doubled Gemini limits, Gemini Omni and study tools). A valid payment method is required, and the plan renews at the local monthly price unless cancelled. Regional terms differ: renewal is **KRW 7,500/month** in Korea and **JPY 725/month** in Japan, while the US page offers US college students a free one-year Google AI Pro plan. Redeem by **December 31, 2026**.
+>
+> 👉 **[Google Gemini student offer](https://gemini.google/students/)** · [Korea](https://gemini.google/kr/students/?hl=ko) · [Japan](https://gemini.google/jp/students/?hl=ja)
 
 ## Contents
 
@@ -32,18 +39,19 @@ _Last updated: 2026-12-05_
 
 - 🎓 [Replit Student Discount](https://replit.com/edu/students) - 50% off the Replit Core plan ($10/month) for students, including full AI credits for Replit Agent to build and deploy apps from natural language. Verify with a .edu email.
 - 🎓 [Lovable for Students](https://lovable.dev/students) - 50% off the Lovable Pro plan ($12.50/month) for up to 12 months. Available to students at accredited universities worldwide; verify with a university email or student ID. Must be activated from the Free plan and cannot be reactivated once cancelled.
-- 🎓 [Bolt.new Education Discount](https://bolt.new/education-discount) - 50% off Bolt Pro for university and higher-education students (teachers get Pro for free). Verify via SheerID to receive a coupon code; K-12 is not eligible.
+- 🎓 [Bolt.new Education Discount](https://bolt.new/education-discount) - Ended: Bolt's official pricing lists only Free ($0), Pro ($25/month), Teams ($30/member/month) and Enterprise (custom), with no student or education plan, and the education-discount page returns 404. Kept for reference.
 - 🎓 [v0 for Students (Vercel)](https://v0.app/students) - 1 year of v0 Premium for free — Vercel's AI app builder that generates full-stack apps from prompts. Limited to partner schools (Stanford, MIT, Berkeley, Georgia Tech, Waterloo, and more); sign up with a school email.
 
 ## AI Coding Tools
 
 - 🆓 [GitHub Copilot Free](https://github.com/features/copilot) - AI coding assistant from GitHub. The free plan includes 2,000 code completions per month plus a limited chat allowance; students verified through the GitHub Student Developer Pack get the GitHub Copilot Student plan for free.
-- 🆓 [Cursor Free Plan](https://www.cursor.com/) - AI-powered code editor based on VS Code. The free Hobby plan includes limited Agent, Chat, and Tab completion usage with the Auto model — no credit card required; paid plans start at $20/month.
+- 🆓 [Cursor Free Plan](https://www.cursor.com/) - AI-powered code editor. The Free plan is $0/month with limited chat and agent requests and no student verification; paid plans are Plus at $8/month, Premium at $30/month, Super at $100/month and Ultra at $200/month.
 - 🎓 [Zed Education](https://zed.dev/education) - 1 year of Zed Pro for free for university students aged 18+, including $10/month in AI token credits and unlimited edit predictions. Requires a GitHub account at least 30 days old and a university email; converts to the Free plan after 1 year.
 - 🎓 [OpenAI Codex Student Credits](https://developers.openai.com/community/students) - $100 worth (2,500 credits) of ChatGPT credits usable with Codex, OpenAI's coding agent. Valid for 12 months after issue, one per person. Available to degree-seeking university students in the US and Canada; verify via SheerID.
-- 🎓 [Kiro for Students](https://kiro.dev/students/) - AI coding agent from AWS supporting code generation, debugging, and optimization, with strong AWS service integration. Students aged 18+ at 132 universities across 16 countries receive 1,000 credits per month free for one year, including premium models and Kiro Web. Verify via SheerID with a university email.
+- 🎓 [Kiro for Students](https://kiro.dev/students/) - AI coding agent from AWS supporting code generation, debugging, and optimization, with strong AWS service integration. Students aged 18+ at participating universities receive 1,000 credits per month free for 12 months, including premium models and Kiro Web; unused credits do not roll over and benefits are limited to one per participant. AWS announced 132 universities across 18 countries in September 2026 and has since added more schools, including Kookmin University, Seoul National University and Yonsei University in Korea, and Kobe University, The University of Tokyo and Tohoku University in Japan. Verify via SheerID with a participating-university email.
+- 🎓 [Mistral Vibe Education Plan](https://mistral.ai/pricing) - Verified students and teachers get the Mistral Education plan, which is the Pro plan at $5.99/month instead of $14.99/month, with full access to Mistral Vibe for all-day coding and long-running tasks. Verify with an institutional email issued by a school, university or other eligible education organization; personal email addresses, student IDs, enrollment certificates and confirmation letters are not accepted.
 - 🆓 [Continue.dev](https://www.continue.dev/) - Open-source AI coding agent for VS Code, JetBrains IDEs, and the CLI. Continue has been acquired by Cursor; the open-source codebase remains freely available.
-- 🆓 [Google Antigravity](https://antigravity.google/) - Google's agent-first IDE for building software with autonomous agents. The free individual plan includes Gemini 3 models, Claude, and GPT-OSS, with unlimited Tab completions and unlimited command requests under weekly rate limits.
+- 🆓 [Google Antigravity](https://antigravity.google/) - Google's agent-first development platform with an IDE, app, CLI and SDK. The free individual plan includes a meaningful agent quota refreshed weekly, access to Gemini 4 Hydrogen, unlimited Tab completions, and all product features; Claude and the frontier Gemini models (Gemini 4 Neon, Gemini 4 Carbon, Orchestrator, Claude Sonnet 5.5, Claude Opus 5.5) require a paid Google AI Pro or Ultra plan. Google Workspace accounts do not include Antigravity plans or higher rate limits.
 
 ## AI Assistants & Education Plans
 
@@ -61,6 +69,7 @@ _Last updated: 2026-12-05_
 - 🎓 [Unity Student Plan](https://unity.com/products/unity-student) - Free access to the Unity Pro game development platform for students, including real-time rendering and multiplayer features.
 - 🆓 [Unreal Engine for Students](https://www.unrealengine.com/en-US/students-and-schools) - Epic Games' program allowing students to use Unreal Engine free of charge for educational purposes — learning game development, building projects, and creating interactive experiences.
 - 🆓 [Docker Desktop](https://www.docker.com/products/docker-desktop/) - Free for personal use, students and educators, and small businesses (fewer than 250 employees and under $10 million in annual revenue). Supports container-based development environments and Docker Hub access.
+- 🎓 [Firecrawl Student Program](https://www.firecrawl.dev/student-program) - Verified students receive 10,000 free Firecrawl credits with no credit card, redeemable once per student for educational or personal projects. Requires a valid academic email, enrollment in a college, university or accredited program, and a quick ID check.
 
 ## Cloud
 
@@ -76,7 +85,7 @@ _Last updated: 2026-12-05_
 ## Design
 
 - 🎓 [Adobe Creative Cloud for Students](https://www.adobe.com/creativecloud/buy/students.html) - Students and teachers save 71% on Creative Cloud Pro (Photoshop, Illustrator, Premiere Pro, and more) for the first year — US$19.99/month (regularly US$69.99), then US$39.99/month. Available to students at accredited educational institutions.
-- 🎓 [Figma for Education](https://www.figma.com/education/) - Free Figma Professional plan for students and teachers, with unlimited team projects and 3,000 monthly AI credits (usable with Figma Make). Figma and FigJam are design and collaboration tools used by professional designers and engineers.
+- 🎓 [Figma for Education](https://www.figma.com/education/) - Free Figma Education plan giving verified students and educators access to the Professional tier and Figma's AI toolkit, including Figma Make. AI credits are assigned per person, reset monthly without rollover, and the allowance may vary by region; the 3,000 credits/month figure applies to full seats on the paid Professional plan, not a guaranteed Education allowance.
 
 ## Productivity
 
