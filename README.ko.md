@@ -6,7 +6,7 @@
 
 [English](README.md) | **한국어** | [日本語](README.ja.md)
 
-_최종 갱신: 2026-12-05_
+_최종 갱신: 2026-12-08_
 
 <!-- AUTO-UPDATE-NOTICE:START -->
 > 이 저장소는 매주 월요일 오전 9시(한국 시간)에 에이전트가 자동으로 조사하여 업데이트 PR을 만듭니다. [업데이트 과정](docs/UPDATING.md#한국어)을 참고하세요. 변경 내용은 PR 병합 후 반영됩니다.
@@ -75,6 +75,7 @@ _최종 갱신: 2026-12-05_
 - 🎓 [Microsoft Azure for Students](https://azure.microsoft.com/en-us/free/students/) - 학생들에게 $100 크레딧과 Azure 서비스 12개월 무료 접근을 제공합니다. 가상 머신, 스토리지, 데이터베이스 등 다양한 클라우드 서비스를 이용할 수 있으며, 학교 이메일로 인증합니다.
 - 🎓 [Google Cloud for Students](https://cloud.google.com/edu/students) - Google에서 학생들에게 Google Cloud Platform(GCP) 리소스와 서비스에 대한 무료 접근권을 제공합니다. Google Skills 크레딧 200개(발급 후 1년간 유효), Google Skills Arcade의 무료 실습, 스킬 배지, Cloud Certificate 등으로 컴퓨팅, 스토리지, 머신러닝, 데이터 분석을 탐색하고 실험할 수 있습니다.
 - 🎓 [MongoDB for Students](https://www.mongodb.com/students) - GitHub Student Developer Pack을 통해 학생에게 MongoDB Atlas 크레딧 $50과 MongoDB 인증(약 $150 상당)을 무료로 제공합니다. 데이터베이스 실력을 쌓고 검증할 수 있습니다.
+- 🎓 [Liite for Education](https://liite.co/education) - 학생과 교육자에게 연간 Pro·Business 플랜을 60% 할인합니다(Pro 연 US$72 → US$28.80). Liite는 HTML 파일, zip, PDF를 올리면 바로 접속 가능한 링크로 호스팅해 주고, 블록으로 링크 인 바이오 페이지와 작은 웹사이트를 만들 수 있으며, 단축 링크와 QR 코드도 제공합니다. 학교 이메일로 인증하며 국가 제한이 없어 한국에서도 신청할 수 있습니다. 승인은 1년간 유효하고 재인증으로 갱신할 수 있습니다. 월간 플랜은 할인 대상이 아니며, 무료 플랜은 누구나 이용할 수 있습니다.
 
 ## 협업 도구
 
