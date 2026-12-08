@@ -61,6 +61,7 @@ _Last updated: 2026-12-05_
 - 🎓 [Unity Student Plan](https://unity.com/products/unity-student) - Free access to the Unity Pro game development platform for students, including real-time rendering and multiplayer features.
 - 🆓 [Unreal Engine for Students](https://www.unrealengine.com/en-US/students-and-schools) - Epic Games' program allowing students to use Unreal Engine free of charge for educational purposes — learning game development, building projects, and creating interactive experiences.
 - 🆓 [Docker Desktop](https://www.docker.com/products/docker-desktop/) - Free for personal use, students and educators, and small businesses (fewer than 250 employees and under $10 million in annual revenue). Supports container-based development environments and Docker Hub access.
+- 🆓 [AI Credits (Student Benefits)](https://aicredits.tech/deals#student-benefits) - Free, hand-verified directory of live AI credits, no-card LLM APIs, and student discounts (lists card/SheerID requirements, last-checked dates, and separates expired offers; no signup needed).
 
 ## Cloud
 

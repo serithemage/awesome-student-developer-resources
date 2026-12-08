@@ -68,6 +68,7 @@ _최종 갱신: 2026-12-05_
 - 🎓 [Unity Student Plan](https://unity.com/products/unity-student) - Unity는 학생들에게 Unity Pro 게임 개발 플랫폼에 대한 무료 접근권을 제공합니다. 실시간 렌더링, 멀티플레이어 등의 기능이 포함됩니다.
 - 🆓 [Unreal Engine for Students](https://www.unrealengine.com/en-US/students-and-schools) - Epic Games에서 제공하는 프로그램으로, 학생들이 Unreal Engine을 교육 목적으로 무료 사용할 수 있습니다. 게임 개발 학습, 프로젝트 제작, 인터랙티브 경험 구축 등에 활용할 수 있습니다.
 - 🆓 [Docker Desktop](https://www.docker.com/products/docker-desktop/) - Docker Desktop은 개인 사용자, 학생·교육자, 소규모 기업(직원 250명 미만이면서 연 매출 $1,000만 미만)에게 무료로 제공됩니다. 컨테이너 기반 개발 환경 구축, Docker Hub 접근 등을 지원합니다.
+- 🆓 [AI Credits (학생 혜택)](https://aicredits.tech/deals#student-benefits) - 무료 AI 크레딧, 카드 없는 LLM API, 학생 할인을 수동 검증해 정리하는 무료 디렉토리 (카드/SheerID 조건과 최종 확인일 표시, 만료된 혜택 별도 보관, 회원가입 불필요).
 
 ## 클라우드
 
