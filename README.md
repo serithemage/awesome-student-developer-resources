@@ -6,7 +6,7 @@ A curated list of discounts and free programs for student developers — focused
 
 **English** | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-_Last updated: 2026-12-05_
+_Last updated: 2026-12-11_
 
 <!-- AUTO-UPDATE-NOTICE:START -->
 > This repository is updated through weekly automated agent research (Mondays, 00:00 UTC). [How updates work](docs/UPDATING.md#english). Changes appear after the update pull request is merged.
@@ -68,6 +68,7 @@ _Last updated: 2026-12-05_
 - 🎓 [Microsoft Azure for Students](https://azure.microsoft.com/en-us/free/students/) - $100 credit and 12 months of free access to Azure services, including virtual machines, storage, and databases. Verify with a school email.
 - 🎓 [Google Cloud for Students](https://cloud.google.com/edu/students) - Free access to Google Cloud Platform (GCP) resources for students: 200 free Google Skills credits (valid for one year), no-cost hands-on labs via Google Skills Arcade, skill badges, and Cloud Certificates to explore compute, storage, machine learning, and data analytics.
 - 🎓 [MongoDB for Students](https://www.mongodb.com/students) - Through the GitHub Student Developer Pack, students get $50 in MongoDB Atlas credits and a free MongoDB certification (a $150 value) to build and validate database skills.
+- 🎓 [Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/) - Limited to partner schools: Fondation Simafri gives students a free VPS (1 vCPU, 2 GB RAM, 20 GB NVMe, root SSH) for 10 months, with enrollment confirmed by the school.
 
 ## Collaboration
 

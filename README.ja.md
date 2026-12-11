@@ -6,7 +6,7 @@
 
 [English](README.md) | [한국어](README.ko.md) | **日本語**
 
-_最終更新: 2026-12-05_
+_最終更新: 2026-12-11_
 
 <!-- AUTO-UPDATE-NOTICE:START -->
 > このリポジトリでは、毎週月曜日の午前9時（日本時間）にエージェントが自動調査し、更新PRを作成します。[更新の流れ](docs/UPDATING.md#日本語)をご覧ください。変更はPRのマージ後に反映されます。
@@ -68,6 +68,7 @@ _最終更新: 2026-12-05_
 - 🎓 [Microsoft Azure for Students](https://azure.microsoft.com/en-us/free/students/) - 学生に$100のクレジットとAzureサービスへの12か月間の無料アクセスを提供します。仮想マシン、ストレージ、データベースなど様々なクラウドサービスを利用でき、学校のメールアドレスで認証します。
 - 🎓 [Google Cloud for Students](https://cloud.google.com/edu/students) - Googleが学生にGoogle Cloud Platform(GCP)のリソースとサービスへの無料アクセスを提供します。Google Skillsクレジット200個(発行から1年間有効)、Google Skills Arcadeの無料ハンズオン、スキルバッジ、Cloud Certificateなどで、コンピューティング、ストレージ、機械学習、データ分析を探索・実験できます。
 - 🎓 [MongoDB for Students](https://www.mongodb.com/students) - GitHub Student Developer Packを通じて、学生にMongoDB Atlasクレジット$50とMongoDB認定資格(約$150相当)を無料で提供します。データベーススキルの習得と証明に役立ちます。
+- 🎓 [Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/) - パートナー校限定で、Fondation Simafriが学生にVPS(1 vCPU、2GB RAM、20GB NVMe、root SSH)を10か月間無料で提供します。在籍確認は学校が行います。
 
 ## コラボレーションツール
 
