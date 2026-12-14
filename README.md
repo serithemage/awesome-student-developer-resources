@@ -6,13 +6,20 @@ A curated list of discounts and free programs for student developers — focused
 
 **English** | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-_Last updated: 2026-12-05_
+_Last updated: 2026-12-14_
 
 <!-- AUTO-UPDATE-NOTICE:START -->
 > This repository is updated through weekly automated agent research (Mondays, 00:00 UTC). [How updates work](docs/UPDATING.md#english). Changes appear after the update pull request is merged.
 >
 > Agent research may contain errors or outdated information. Check the official program website for current benefits, eligibility, and deadlines before applying.
 <!-- AUTO-UPDATE-NOTICE:END -->
+
+> [!WARNING]
+> **Ending soon: Gemini for Students (deadline December 31, 2026)**
+>
+> Eligible university students aged 18+ in supported regions, including South Korea and Japan, can get a free 12-month Google AI Plus student plan (2x usage limits, 400GB cloud storage, Gemini Omni, and study tools). A valid payment method is required at sign-up; unless cancelled before the trial ends, Google AI Plus auto-charges the local monthly rate (₩7,500/month in Korea, ¥725/month in Japan). Redeem by **December 31, 2026**.
+>
+> 👉 **[Official program page](https://gemini.google/students/)** · [Korea student page](https://gemini.google/kr/students/?hl=ko) · [Japan student page](https://gemini.google/jp/students/?hl=ja)
 
 ## Contents
 
@@ -31,19 +38,19 @@ _Last updated: 2026-12-05_
 ## Vibe Coding & AI App Builders
 
 - 🎓 [Replit Student Discount](https://replit.com/edu/students) - 50% off the Replit Core plan ($10/month) for students, including full AI credits for Replit Agent to build and deploy apps from natural language. Verify with a .edu email.
-- 🎓 [Lovable for Students](https://lovable.dev/students) - 50% off the Lovable Pro plan ($12.50/month) for up to 12 months. Available to students at accredited universities worldwide; verify with a university email or student ID. Must be activated from the Free plan and cannot be reactivated once cancelled.
+- 🎓 [Lovable for Students](https://lovable.dev/students) - 50% off the Lovable Pro 100-credit monthly plan ($25 to $12.50/month) for up to 12 months, including 100 credits per month and Pro features. University students aged 18 or older with a school-issued email address; personal addresses such as Gmail cannot be verified. Verification checks the account email domain against Lovable's list of academic institutions, and a review can be requested if the domain is not listed. The discount is only for users on the Free plan, applies only to the Pro 100-credit monthly plan, and cannot be reactivated once cancelled.
 - 🎓 [Bolt.new Education Discount](https://bolt.new/education-discount) - 50% off Bolt Pro for university and higher-education students (teachers get Pro for free). Verify via SheerID to receive a coupon code; K-12 is not eligible.
 - 🎓 [v0 for Students (Vercel)](https://v0.app/students) - 1 year of v0 Premium for free — Vercel's AI app builder that generates full-stack apps from prompts. Limited to partner schools (Stanford, MIT, Berkeley, Georgia Tech, Waterloo, and more); sign up with a school email.
 
 ## AI Coding Tools
 
 - 🆓 [GitHub Copilot Free](https://github.com/features/copilot) - AI coding assistant from GitHub. The free plan includes 2,000 code completions per month plus a limited chat allowance; students verified through the GitHub Student Developer Pack get the GitHub Copilot Student plan for free.
-- 🆓 [Cursor Free Plan](https://www.cursor.com/) - AI-powered code editor based on VS Code. The free Hobby plan includes limited Agent, Chat, and Tab completion usage with the Auto model — no credit card required; paid plans start at $20/month.
+- 🆓 [Cursor Free Plan](https://www.cursor.com/) - AI-powered code editor based on VS Code. The Free plan is $0/month with limited Agent, Chat, and Tab completion usage using first-party models (Grok and Composer) and standard X, with no student verification. Current plans for new customers start at Plus $8/month and Premium $30/month; legacy Hobby remains free and legacy Pro is $20/month.
 - 🎓 [Zed Education](https://zed.dev/education) - 1 year of Zed Pro for free for university students aged 18+, including $10/month in AI token credits and unlimited edit predictions. Requires a GitHub account at least 30 days old and a university email; converts to the Free plan after 1 year.
 - 🎓 [OpenAI Codex Student Credits](https://developers.openai.com/community/students) - $100 worth (2,500 credits) of ChatGPT credits usable with Codex, OpenAI's coding agent. Valid for 12 months after issue, one per person. Available to degree-seeking university students in the US and Canada; verify via SheerID.
 - 🎓 [Kiro for Students](https://kiro.dev/students/) - AI coding agent from AWS supporting code generation, debugging, and optimization, with strong AWS service integration. Students aged 18+ at 132 universities across 16 countries receive 1,000 credits per month free for one year, including premium models and Kiro Web. Verify via SheerID with a university email.
 - 🆓 [Continue.dev](https://www.continue.dev/) - Open-source AI coding agent for VS Code, JetBrains IDEs, and the CLI. Continue has been acquired by Cursor; the open-source codebase remains freely available.
-- 🆓 [Google Antigravity](https://antigravity.google/) - Google's agent-first IDE for building software with autonomous agents. The free individual plan includes Gemini 3 models, Claude, and GPT-OSS, with unlimited Tab completions and unlimited command requests under weekly rate limits.
+- 🆓 [Google Antigravity](https://antigravity.google/) - Google's agent-first IDE for building software with autonomous agents. The free individual plan is $0/month and includes access across the Antigravity app, CLI, IDE extensions, and Python SDK; parallel background agents, subagents, browser use, and scheduled tasks; a baseline agent quota refreshed weekly; and the Gemini 4 Hydrogen model. Claude Sonnet 5.5/Opus 5.5 and Gemini 4 Neon/Carbon are available on paid Google AI Pro or Ultra plans, not the free individual plan. Available to personal Google Accounts aged 18+ in supported countries; Google Workspace accounts are not personal accounts.
 
 ## AI Assistants & Education Plans
 
@@ -76,11 +83,11 @@ _Last updated: 2026-12-05_
 ## Design
 
 - 🎓 [Adobe Creative Cloud for Students](https://www.adobe.com/creativecloud/buy/students.html) - Students and teachers save 71% on Creative Cloud Pro (Photoshop, Illustrator, Premiere Pro, and more) for the first year — US$19.99/month (regularly US$69.99), then US$39.99/month. Available to students at accredited educational institutions.
-- 🎓 [Figma for Education](https://www.figma.com/education/) - Free Figma Professional plan for students and teachers, with unlimited team projects and 3,000 monthly AI credits (usable with Figma Make). Figma and FigJam are design and collaboration tools used by professional designers and engineers.
+- 🎓 [Figma for Education](https://www.figma.com/education/) - Free Figma Education access for verified students and educators: higher education, approved bootcamps, and secondary/high schools receive the Professional plan, while K-12 students and educators receive the Enterprise plan through their school or district. Education users receive a monthly AI credit allowance that refreshes monthly and varies by region; AI tools including Figma Make are available only to higher education and bootcamp Education users, not K-12 or high school users. Verification requires a school email; higher education applicants verify through SheerID, and students under 13 require their school to contact Figma and sign its school terms. Student access lasts 1 year, educator access 2 years, and bootcamp/online course student access 6 months, with reapplication required if still enrolled. Figma for Education is only available in select regions.
 
 ## Productivity
 
-- 🎓 [Notion for Students and Educators](https://www.notion.so/students) - Free Plus plan for students and educators. Notion is an all-in-one productivity tool for note-taking, task management, and wikis. Sign up with a school email.
+- 🎓 [Notion for Students and Educators](https://www.notion.so/students) - Free Notion Education Plan for individual students and educators in a one-member workspace, including unlimited pages and blocks, file uploads, additional customization and publishing features, and 30-day version history. Requires a school email at an accredited college or university recognized per the WHED as the main account email; student IDs or other documentation are not accepted, and K-12 students, educators, and personal-email accounts are not eligible. Each school email can claim the offer once for one workspace, access must be re-verified yearly, and the plan has no set end date. Student organizations at select verified higher-education institutions may also apply for free workspaces for members.
 
 ## Contributing
 
