@@ -77,6 +77,7 @@ _最終更新: 2026-12-05_
 
 - 🎓 [Adobe Creative Cloud for Students](https://www.adobe.com/creativecloud/buy/students.html) - Adobeは学生と教師に、Photoshop、Illustrator、Premiere Proなどを含むCreative Cloud Proを初年度71%オフの月US$19.99(通常US$69.99)で提供し、2年目以降は月US$39.99です。認定教育機関の在学生が対象です。
 - 🎓 [Figma for Education](https://www.figma.com/education/) - 学生や教師であればFigma Professionalプランを無料で利用でき、無制限のチームプロジェクトと月3,000のAIクレジット(Figma Makeなどで使用可能)をサポートします。FigmaとFigJamは、プロのデザイナーやエンジニアが使用するデザイン・コラボレーションソフトウェアです。
+- 🆓 [SpokesX 無料動画・ソーシャルカードツール群](https://www.spokesx.com/tools) - YouTube `00:00` チャプター＆Open Graph `og:video` カード生成ツール、`VideoObject` JSON-LDスキーマ検証ツール、ITU-R BS.1770-4 `LUFS` ラウドネス計算機、HTML5 `<video>` ビットレート/LCP計算機、WebVTT/SRT字幕チェッカーなど、15種類のブラウザ完結型動画・メディアツールを誰でも永続無料で利用できます。登録不要・学生認証(`.edu`)不要・ファイルアップロードゼロで動作します(SpokesX AI動画スタジオ本体は別途有料プラン)。
 
 ## 生産性ツール
 
