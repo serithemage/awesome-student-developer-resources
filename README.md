@@ -77,6 +77,7 @@ _Last updated: 2026-12-05_
 
 - 🎓 [Adobe Creative Cloud for Students](https://www.adobe.com/creativecloud/buy/students.html) - Students and teachers save 71% on Creative Cloud Pro (Photoshop, Illustrator, Premiere Pro, and more) for the first year — US$19.99/month (regularly US$69.99), then US$39.99/month. Available to students at accredited educational institutions.
 - 🎓 [Figma for Education](https://www.figma.com/education/) - Free Figma Professional plan for students and teachers, with unlimited team projects and 3,000 monthly AI credits (usable with Figma Make). Figma and FigJam are design and collaboration tools used by professional designers and engineers.
+- 🆓 [SpokesX Free Video & Social Card Tools](https://www.spokesx.com/tools) - 15 permanently free, browser-based video and social media utilities — including YouTube `00:00` video chapters and Open Graph `og:video` card generator, `VideoObject` JSON-LD schema validator, ITU-R BS.1770-4 `LUFS` loudness calculator, HTML5 `<video>` bitrate/LCP calculator, and WebVTT/SRT caption pacing checker. Free for everyone with no signup, no `.edu` verification, and zero file uploads (the SpokesX AI video studio is a separate paid product).
 
 ## Productivity
 
