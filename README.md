@@ -76,6 +76,7 @@ _Last updated: 2026-12-05_
 ## Design
 
 - 🎓 [Adobe Creative Cloud for Students](https://www.adobe.com/creativecloud/buy/students.html) - Students and teachers save 71% on Creative Cloud Pro (Photoshop, Illustrator, Premiere Pro, and more) for the first year — US$19.99/month (regularly US$69.99), then US$39.99/month. Available to students at accredited educational institutions.
+- 🆓 [DrawMini](https://drawmini.com) - Free Paint 11 style drawing app in the browser for Mac, Chromebook and Linux. No account, no AI, free for everyone, no student verification needed.
 - 🎓 [Figma for Education](https://www.figma.com/education/) - Free Figma Professional plan for students and teachers, with unlimited team projects and 3,000 monthly AI credits (usable with Figma Make). Figma and FigJam are design and collaboration tools used by professional designers and engineers.
 
 ## Productivity
