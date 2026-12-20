@@ -76,6 +76,7 @@ _最終更新: 2026-12-05_
 ## デザインツール
 
 - 🎓 [Adobe Creative Cloud for Students](https://www.adobe.com/creativecloud/buy/students.html) - Adobeは学生と教師に、Photoshop、Illustrator、Premiere Proなどを含むCreative Cloud Proを初年度71%オフの月US$19.99(通常US$69.99)で提供し、2年目以降は月US$39.99です。認定教育機関の在学生が対象です。
+- 🆓 [DrawMini](https://drawmini.com) - Mac、Chromebook、Linuxのブラウザで使える無料のPaint 11風お絵描きアプリです。アカウントもAIも不要で、学生認証なしで誰でも無料です。
 - 🎓 [Figma for Education](https://www.figma.com/education/) - 学生や教師であればFigma Professionalプランを無料で利用でき、無制限のチームプロジェクトと月3,000のAIクレジット(Figma Makeなどで使用可能)をサポートします。FigmaとFigJamは、プロのデザイナーやエンジニアが使用するデザイン・コラボレーションソフトウェアです。
 
 ## 生産性ツール
