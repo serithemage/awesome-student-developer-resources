@@ -81,6 +81,7 @@ _最終更新: 2026-12-05_
 ## 生産性ツール
 
 - 🎓 [Notion for Students and Educators](https://www.notion.so/students) - Notionはノート作成、タスク管理、Wiki作成など多様な機能を提供するオールインワン生産性ツールです。学生と教育者に無料のPlusプランを提供しており、学校のメールアドレスで登録すると利用できます。
+- 🎓 [Nail Excel for Students](https://nailexcel.com/ja/excel-gakusei-muryo) - 学生はProプランを12か月間無料で利用できます(在学中は更新可能、カード登録不要)。Nail Excelは、ブラウザ上の短い練習問題でExcelの数式と会計を学べる学習サービスです。学校のメールアドレスでログインすると利用でき、世界中の学校に対応しています。卒業生用アドレスは対象外です。
 
 ## コントリビュート
 
