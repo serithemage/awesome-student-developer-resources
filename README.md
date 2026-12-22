@@ -81,6 +81,7 @@ _Last updated: 2026-12-05_
 ## Productivity
 
 - 🎓 [Notion for Students and Educators](https://www.notion.so/students) - Free Plus plan for students and educators. Notion is an all-in-one productivity tool for note-taking, task management, and wikis. Sign up with a school email.
+- 🎓 [Nail Excel for Students](https://nailexcel.com/free-excel-course-for-students) - Free Pro plan for 12 months (renews while you are a student), no card required. Nail Excel teaches Excel formulas and accounting through short exercises in the browser. Log in with a school email; schools worldwide are supported, alumni addresses are not.
 
 ## Contributing
 
