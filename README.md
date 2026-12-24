@@ -81,6 +81,7 @@ _Last updated: 2026-12-05_
 ## Productivity
 
 - 🎓 [Notion for Students and Educators](https://www.notion.so/students) - Free Plus plan for students and educators. Notion is an all-in-one productivity tool for note-taking, task management, and wikis. Sign up with a school email.
+- 🆓 [NOVIP](https://novip.site/en) - About 100 free browser tools for students (PDF merging and conversion, ID photo and image compression, Excel and text utilities, grade calculation). No sign-up, no membership, no watermark; most tools process files locally in the browser. Free for everyone, no student verification required.
 
 ## Contributing
 
