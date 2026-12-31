@@ -61,6 +61,7 @@ _最終更新: 2026-12-05_
 - 🎓 [Unity Student Plan](https://unity.com/products/unity-student) - Unityは学生にゲーム開発プラットフォームUnity Proへの無料アクセスを提供しています。リアルタイムレンダリング、マルチプレイヤーなどの機能が含まれます。
 - 🆓 [Unreal Engine for Students](https://www.unrealengine.com/en-US/students-and-schools) - Epic Gamesが提供するプログラムで、学生は教育目的でUnreal Engineを無料で利用できます。ゲーム開発の学習、プロジェクト制作、インタラクティブ体験の構築などに活用できます。
 - 🆓 [Docker Desktop](https://www.docker.com/products/docker-desktop/) - Docker Desktopは個人ユーザー、学生・教育者、小規模企業(従業員250人未満かつ年間売上1,000万ドル未満)に無料で提供されます。コンテナベースの開発環境構築、Docker Hubへのアクセスなどをサポートします。
+- 🆓 [Zipline](https://zipline.fast/pricing) - GitHub Actionsのジョブを実行するLinuxランナーです。毎月12,000 vCPU分（2 vCPUの場合は100時間）を誰でも無料で利用できます。GitHubアカウントでサインインするだけで使え、クレジットカードや学生認証は不要です。無料分を超えると、1 vCPU分あたり$0.001の料金がかかります。
 
 ## クラウド
 
