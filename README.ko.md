@@ -75,6 +75,7 @@ _최종 갱신: 2026-12-05_
 - 🎓 [Microsoft Azure for Students](https://azure.microsoft.com/en-us/free/students/) - 학생들에게 $100 크레딧과 Azure 서비스 12개월 무료 접근을 제공합니다. 가상 머신, 스토리지, 데이터베이스 등 다양한 클라우드 서비스를 이용할 수 있으며, 학교 이메일로 인증합니다.
 - 🎓 [Google Cloud for Students](https://cloud.google.com/edu/students) - Google에서 학생들에게 Google Cloud Platform(GCP) 리소스와 서비스에 대한 무료 접근권을 제공합니다. Google Skills 크레딧 200개(발급 후 1년간 유효), Google Skills Arcade의 무료 실습, 스킬 배지, Cloud Certificate 등으로 컴퓨팅, 스토리지, 머신러닝, 데이터 분석을 탐색하고 실험할 수 있습니다.
 - 🎓 [MongoDB for Students](https://www.mongodb.com/students) - GitHub Student Developer Pack을 통해 학생에게 MongoDB Atlas 크레딧 $50과 MongoDB 인증(약 $150 상당)을 무료로 제공합니다. 데이터베이스 실력을 쌓고 검증할 수 있습니다.
+- 🎓 [JustMac.app](https://justmac.app/en/mac-for-students) - 브라우저에서 실제 Mac을 하루 또는 주 단위로 빌려, Mac이 없어도 Xcode로 iOS 앱을 빌드하고 서명해 업로드할 수 있습니다. 코드 STUDENT10으로 1회 결제 10% 할인을 받을 수 있으며, .edu 이메일이나 학생증은 필요 없습니다(만 18세 이상).
 
 ## 협업 도구
 
