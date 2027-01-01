@@ -42,6 +42,7 @@ _最終更新: 2026-12-05_
 - 🎓 [Zed Education](https://zed.dev/education) - 18歳以上の大学在学生にZed Proを1年間無料で提供します。月$10相当のAIトークンクレジットと無制限のedit predictionが含まれます。作成から30日以上経過したGitHubアカウントと大学のメールアドレスで認証し、1年後はFreeプランに移行します。
 - 🎓 [OpenAI Codex Student Credits](https://developers.openai.com/community/students) - OpenAIのコーディングエージェントCodexに使える$100相当(2,500クレジット)のChatGPTクレジットを提供します。発行後12か月有効、1人1回で、米国・カナダ在住の学位課程の大学生がSheerID認証で受け取れます。
 - 🎓 [Kiro for Students](https://kiro.dev/students/) - AWSが提供するAIコーディングエージェントです。コード生成、デバッグ、最適化をサポートし、AWSサービスとの統合が強みです。16か国132大学の18歳以上の学生が1年間、毎月1,000クレジットを無料で受け取れ、プレミアムモデルとKiro Webが含まれます。大学のメールアドレスでSheerID認証を行います。
+- 🎓 [Omi Plus 学生向け特典](https://builditomi.com/students) - Omi Plus が6か月無料。4つのAI製品（ターミナル用AIエンジニアの Omi CLI、Omi Work、Omi Done、Omi TeamUp）を1つのプランで利用可能。学校・大学のメールアドレスで認証し、カード登録は不要、自動更新なし。
 - 🆓 [Continue.dev](https://www.continue.dev/) - VS Code、JetBrains IDE、CLIをサポートするオープンソースのAIコーディングエージェントです。Cursorに買収されましたが、オープンソースのコードベースは引き続き無料で公開されています。
 - 🆓 [Google Antigravity](https://antigravity.google/) - 自律エージェントでソフトウェアを構築するGoogleのエージェントファーストIDEです。無料の個人プランでGemini 3モデル、Claude、GPT-OSSを利用でき、週次の利用上限内でTab補完とコマンドリクエストを無制限に使えます。
 
