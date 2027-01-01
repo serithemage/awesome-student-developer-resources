@@ -68,6 +68,7 @@ _Last updated: 2026-12-05_
 - 🎓 [Microsoft Azure for Students](https://azure.microsoft.com/en-us/free/students/) - $100 credit and 12 months of free access to Azure services, including virtual machines, storage, and databases. Verify with a school email.
 - 🎓 [Google Cloud for Students](https://cloud.google.com/edu/students) - Free access to Google Cloud Platform (GCP) resources for students: 200 free Google Skills credits (valid for one year), no-cost hands-on labs via Google Skills Arcade, skill badges, and Cloud Certificates to explore compute, storage, machine learning, and data analytics.
 - 🎓 [MongoDB for Students](https://www.mongodb.com/students) - Through the GitHub Student Developer Pack, students get $50 in MongoDB Atlas credits and a free MongoDB certification (a $150 value) to build and validate database skills.
+- 🎓 [JustMac.app](https://justmac.app/en/mac-for-students) - Rent a real Mac in the browser by the day or week to build, sign and upload iOS apps with Xcode without owning a Mac. Students get 10% off one payment with the code STUDENT10; no .edu email or student ID needed (18+).
 
 ## Collaboration
 
