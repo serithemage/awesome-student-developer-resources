@@ -49,6 +49,7 @@ _최종 갱신: 2026-12-05_
 - 🎓 [Zed Education](https://zed.dev/education) - 만 18세 이상 대학 재학생에게 Zed Pro 1년 무료를 제공합니다. 월 $10 상당의 AI 토큰 크레딧과 무제한 edit prediction이 포함됩니다. 생성 30일 이상 된 GitHub 계정과 대학 이메일로 인증하며, 1년 후 Free 플랜으로 전환됩니다.
 - 🎓 [OpenAI Codex Student Credits](https://developers.openai.com/community/students) - OpenAI의 코딩 에이전트 Codex에 사용할 수 있는 $100 상당(2,500 크레딧)의 ChatGPT 크레딧을 제공합니다. 발급 후 12개월 유효, 1인 1회이며, 미국·캐나다 거주 학위과정 대학생이 SheerID로 인증해 받을 수 있습니다.
 - 🎓 [Kiro for Students](https://kiro.dev/students/) - AWS에서 제공하는 AI 코딩 에이전트입니다. 코드 생성, 디버깅, 최적화를 지원하며, AWS 서비스와의 통합이 강점입니다. 16개국 132개 대학의 만 18세 이상 학생이 1년간 매달 1,000 크레딧을 무료로 받으며, 프리미엄 모델과 Kiro Web이 포함됩니다. 대학 이메일로 SheerID 인증을 거칩니다.
+- 🎓 [Omi Plus 학생 혜택](https://builditomi.com/students) - Omi Plus 6개월 무료. AI 제품 4개(터미널용 AI 엔지니어 Omi CLI, Omi Work, Omi Done, Omi TeamUp)를 한 플랜으로 제공. 학교·대학 이메일로 인증하며, 카드 등록이 필요 없고 자동 갱신되지 않음.
 - 🆓 [Continue.dev](https://www.continue.dev/) - VS Code, JetBrains IDE, CLI를 지원하는 오픈소스 AI 코딩 에이전트입니다. Cursor에 인수되었으며, 오픈소스 코드베이스는 계속 무료로 공개되어 있습니다.
 - 🆓 [Google Antigravity](https://antigravity.google/) - 자율 에이전트로 소프트웨어를 만드는 Google의 에이전트 우선 IDE입니다. 무료 개인 플랜에서 Gemini 3 모델, Claude, GPT-OSS를 사용할 수 있으며, 주간 사용량 제한 내에서 Tab 완성과 명령 요청을 무제한으로 이용할 수 있습니다.
 
